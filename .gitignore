@@ -1,0 +1,74 @@
+# === Maven ===
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Si feis servir Maven Wrapper, s'ignora el jar però no el script mvnw
+.mvn/wrapper/maven-wrapper.jar
+
+# === Java ===
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# === NetBeans ===
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+nbactions.xml
+nb-configuration.xml
+
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# === Eclipse / STS ===
+.project
+.classpath
+.settings/
+.metadata/
+.factorypath
+bin/
+
+# === Visual Studio Code ===
+.vscode/
+
+# === Fitxers temporals i variables d'entorn ===
+*.tmp
+*.bak
+*.swp
+*~
+.env
+.env.*
+
+# === Sistema operatiu (Windows, macOS, Linux) ===
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.directory
